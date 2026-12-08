@@ -69,7 +69,7 @@ const DEFAULTS = {
     "examFeePrimary": 30,
     "pCompanion": 0.3,
     "examFeeCompanion": 15,
-    "cvr": 0.85,
+    "cvr": 0.5,
     "mix": [
       {
         "label": "Standard frame glasses + Atropine",
